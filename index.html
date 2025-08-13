@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rifa da Sorte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Sora:wght@100..800&display=swap" 
+rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="flex">
+        <div class="container1">
+            <nav>
+                <img class="nav-img" src="Group 8.png" alt="">
+                <h2>RIFA</h2>
+                <p>Sorteio</p>
+                <p class="p-nav">Cadastro de Usuários</p>
+            </nav>
+            <div class="mt-5">
+                <p>RIFA DE DOCES(OU QUALQUER TEMA)</p>
+                <h1 class="mt-2">RIFA</h1>
+            </div>
+            <div class="mt-4">
+                <nav>
+                    <img src="Frame.png" alt="">
+                    <p class="p-img">COMO FUNCIONA?</p>
+                </nav>
+                <p class="p2">A rifa utiliza um algoritimo que realiza o sorteio de forma
+                aleatória a partir de uma lista de participantes.
+                </p>
+                <p class="p2 mt-2">Este processo garante que o vencedor seja selecionado de
+                maneira <span>justa</span> e <span>imprevisível.</span>
+                </p>
+            </div>
+        </div>
+        <div class="container2 mt-6">
+            <h3>RESULTADO DO SORTEIO</h3>
+            <div class="mt-2">
+                <h2 id="result_name" class="h2-container2 mt-2"></h2>
+                <p  id="result_email" class=" p-container2 mt-2"></p>
+            </div>
+            <div class="mt-3">
+                <button onclick="sortear()">SORTEAR NOVAMENTE</button>
+            </div> 
+            <div class="mt-4">
+                <h4>PARTICIPANTES</h4>
+                <ul id="usuarios_list"></ul>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="java.js"></script>
+</html>
